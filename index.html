@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECNO CERCA | Tecnología para todos</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Iconos de Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado text-center">
+        <div class="container py-4">
+            <h1><i class="bi bi-laptop"></i> TECNO CERCA</h1>
+            <p class="lema">La tecnología más cerca de tu comunidad</p>
+        </div>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav class="navbar navbar-expand-lg navbar-dark menu sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#" onclick="mostrarSeccion('inicio')">
+                <i class="bi bi-cpu"></i> TECNO CERCA
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false"
+                aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto text-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="mostrarSeccion('inicio')">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="mostrarSeccion('nosotros')">Quiénes somos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="mostrarSeccion('servicios')">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="mostrarSeccion('consejos')">Consejos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="mostrarSeccion('contacto')">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- INICIO -->
+        <section id="inicio" class="pantalla activa">
+            <div class="container py-5">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-6">
+                        <span class="etiqueta">Tecnología al alcance de todos</span>
+                        <h2 class="titulo-principal mt-3">
+                            ¡Descubre un mundo de posibilidades digitales!
+                        </h2>
+                        <p class="texto-principal">
+                            En TECNO CERCA acercamos la tecnología a las personas
+                            mediante orientación, aprendizaje y soluciones
+                            tecnológicas que facilitan la vida diaria.
+                        </p>
+                        <button class="btn boton-principal"
+                            onclick="mostrarSeccion('servicios')">
+                            Conoce nuestros servicios
+                            <i class="bi bi-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <div class="col-lg-6 text-center">
+                        <img src="imagenes/inicio.jpg"
+                            class="img-fluid imagen-inicio"
+                            alt="Tecnología y herramientas digitales">
+                    </div>
+                </div>
+
+                <div class="row g-4 mt-4">
+                    <div class="col-md-4">
+                        <div class="tarjeta-inicio text-center">
+                            <i class="bi bi-mortarboard-fill icono-tarjeta"></i>
+                            <h3>Aprendizaje</h3>
+                            <p>Conocimientos digitales explicados de forma sencilla.</p>
+                            <button class="btn boton-secundario"
+                                onclick="mostrarSeccion('consejos')">Ver consejos</button>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="tarjeta-inicio text-center">
+                            <i class="bi bi-pc-display icono-tarjeta"></i>
+                            <h3>Soluciones</h3>
+                            <p>Orientación para utilizar mejor los dispositivos.</p>
+                            <button class="btn boton-secundario"
+                                onclick="mostrarSeccion('servicios')">Ver servicios</button>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="tarjeta-inicio text-center">
+                            <i class="bi bi-people-fill icono-tarjeta"></i>
+                            <h3>Comunidad</h3>
+                            <p>Una iniciativa para acercar la tecnología a todos.</p>
+                            <button class="btn boton-secundario"
+                                onclick="mostrarSeccion('nosotros')">Conócenos</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIÉNES SOMOS -->
+        <section id="nosotros" class="pantalla">
+            <div class="container py-5">
+                <div class="text-center mb-4">
+                    <span class="etiqueta">Conoce nuestro proyecto</span>
+                    <h2 class="titulo-seccion">¿Quiénes somos?</h2>
+                    <p>Conectamos a las personas con nuevas oportunidades digitales.</p>
+                </div>
+
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-6">
+                        <img src="imagenes/tecnocerca.jpg"
+                            class="img-fluid imagen-seccion"
+                            alt="Personas aprendiendo sobre tecnología">
+                    </div>
+
+                    <div class="col-lg-6">
+                        <article class="contenido">
+                            <h3>TECNO CERCA: tecnología para la comunidad</h3>
+                            <p>
+                                TECNO CERCA es una propuesta orientada a facilitar
+                                el acceso al conocimiento tecnológico. Su propósito
+                                es brindar información y orientación a las personas
+                                que desean aprender a utilizar herramientas digitales
+                                en sus actividades cotidianas.
+                            </p>
+                            <p>
+                                El proyecto busca que niños, jóvenes y adultos puedan
+                                conocer mejor el funcionamiento de sus dispositivos,
+                                utilizar internet de manera responsable y aprovechar
+                                los recursos tecnológicos para estudiar, comunicarse
+                                y realizar diferentes actividades. A través de
+                                explicaciones sencillas y recomendaciones prácticas,
+                                queremos contribuir al aprendizaje digital de la
+                                comunidad.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="row g-4 mt-4">
+                    <div class="col-md-6">
+                        <div class="tarjeta-color tarjeta-azul">
+                            <i class="bi bi-bullseye"></i>
+                            <h3>Misión</h3>
+                            <p>Acercar la tecnología a la comunidad mediante orientación y recursos digitales fáciles de comprender.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="tarjeta-color tarjeta-verde">
+                            <i class="bi bi-eye-fill"></i>
+                            <h3>Visión</h3>
+                            <p>Ser una iniciativa que motive a más personas a aprender, utilizar y aprovechar la tecnología.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICIOS -->
+        <section id="servicios" class="pantalla">
+            <div class="container py-5">
+                <div class="text-center mb-5">
+                    <span class="etiqueta">Lo que ofrecemos</span>
+                    <h2 class="titulo-seccion">Nuestros servicios</h2>
+                    <p>Orientación tecnológica para diferentes necesidades.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card tarjeta-servicio h-100">
+                            <img src="imagenes/servicios.jpg" class="card-img-top img-fluid"
+                                alt="Asistencia técnica informática">
+                            <div class="card-body">
+                                <h3 class="card-title">Asistencia informática</h3>
+                                <p class="card-text">Orientación básica para identificar problemas comunes en computadoras.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card tarjeta-servicio h-100">
+                            <div class="icono-servicio"><i class="bi bi-wifi"></i></div>
+                            <div class="card-body">
+                                <h3 class="card-title">Internet y conectividad</h3>
+                                <p class="card-text">Información para conectarse a redes y utilizar internet correctamente.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card tarjeta-servicio h-100">
+                            <div class="icono-servicio"><i class="bi bi-shield-lock-fill"></i></div>
+                            <div class="card-body">
+                                <h3 class="card-title">Seguridad digital</h3>
+                                <p class="card-text">Recomendaciones para proteger cuentas, contraseñas y datos personales.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card tarjeta-servicio h-100">
+                            <div class="icono-servicio"><i class="bi bi-book-half"></i></div>
+                            <div class="card-body">
+                                <h3 class="card-title">Aprendizaje digital</h3>
+                                <p class="card-text">Orientación sobre herramientas digitales útiles para estudiar.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card tarjeta-servicio h-100">
+                            <div class="icono-servicio"><i class="bi bi-phone-fill"></i></div>
+                            <div class="card-body">
+                                <h3 class="card-title">Uso del celular</h3>
+                                <p class="card-text">Ayuda para conocer las funciones y aplicaciones del teléfono móvil.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card tarjeta-servicio h-100">
+                            <div class="icono-servicio"><i class="bi bi-cloud-arrow-up-fill"></i></div>
+                            <div class="card-body">
+                                <h3 class="card-title">Herramientas digitales</h3>
+                                <p class="card-text">Información sobre aplicaciones para crear, guardar y compartir documentos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONSEJOS -->
+        <section id="consejos" class="pantalla">
+            <div class="container py-5">
+                <div class="text-center mb-4">
+                    <span class="etiqueta">Aprende y comparte</span>
+                    <h2 class="titulo-seccion">Consejos tecnológicos</h2>
+                    <p>Pequeñas acciones que ayudan a utilizar la tecnología de manera segura.</p>
+                </div>
+
+                <div class="row align-items-center g-4 mb-4">
+                    <div class="col-lg-6">
+                        <img src="imagenes/consejos.jpg"
+                            class="img-fluid imagen-seccion"
+                            alt="Seguridad y aprendizaje digital">
+                    </div>
+                    <div class="col-lg-6">
+                        <h3>¡Cuida tu información en internet!</h3>
+                        <p>
+                            La tecnología ofrece muchas oportunidades, pero es
+                            importante utilizarla con responsabilidad. Sigue
+                            estas recomendaciones para navegar de forma más segura.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <div class="consejo">
+                            <i class="bi bi-key-fill"></i>
+                            <div>
+                                <h3>Utiliza contraseñas seguras</h3>
+                                <p>Crea claves difíciles de adivinar y evita compartirlas.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="consejo">
+                            <i class="bi bi-link-45deg"></i>
+                            <div>
+                                <h3>Revisa los enlaces</h3>
+                                <p>No abras enlaces sospechosos que lleguen por mensajes o correos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="consejo">
+                            <i class="bi bi-arrow-clockwise"></i>
+                            <div>
+                                <h3>Actualiza tus dispositivos</h3>
+                                <p>Mantén actualizados los programas y aplicaciones.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="consejo">
+                            <i class="bi bi-person-lock"></i>
+                            <div>
+                                <h3>Protege tus datos personales</h3>
+                                <p>Evita publicar información privada en sitios desconocidos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-5">
+                    <h3>Aprende más sobre seguridad digital</h3>
+                    <p>Conoce recomendaciones para protegerte cuando navegas por internet.</p>
+                    <div class="ratio ratio-16x9 video">
+                        <iframe
+                            src="https://www.youtube-nocookie.com/embed/XcXDhoojDS4"
+                            title="Video educativo sobre tecnología"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="pantalla">
+            <div class="container py-5">
+                <div class="text-center mb-5">
+                    <span class="etiqueta">Estamos para ayudarte</span>
+                    <h2 class="titulo-seccion">Contáctanos</h2>
+                    <p>Escríbenos para compartir tus dudas o sugerencias.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-lg-5">
+                        <div class="contacto-info">
+                            <h3>Conectemos contigo</h3>
+                            <p>En TECNO CERCA creemos que aprender sobre tecnología debe estar al alcance de todos.</p>
+
+                            <p><i class="bi bi-laptop"></i> Orientación tecnológica</p>
+                            <p><i class="bi bi-people-fill"></i> Apoyo a la comunidad</p>
+                            <p><i class="bi bi-envelope-fill"></i> Formulario de contacto</p>
+
+                            <h4>Síguenos y comparte</h4>
+                            <p>Comparte esta iniciativa con familiares y amigos.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <form class="formulario p-4" onsubmit="enviarFormulario(event)">
+                            <div class="mb-3">
+                                <label for="nombre" class="form-label">Nombre completo</label>
+                                <input type="text" class="form-control" id="nombre"
+                                    placeholder="Escribe tu nombre" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="correo" class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control" id="correo"
+                                    placeholder="ejemplo@correo.com" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="asunto" class="form-label">Asunto</label>
+                                <input type="text" class="form-control" id="asunto"
+                                    placeholder="Motivo del mensaje" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="mensaje" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="mensaje" rows="4"
+                                    placeholder="Escribe tu mensaje..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn boton-principal w-100">
+                                Enviar mensaje <i class="bi bi-send-fill"></i>
+                            </button>
+                        </form>
+                        <p class="nota-formulario">
+                            Este formulario es demostrativo: muestra una confirmación,
+                            pero todavía no envía mensajes a un correo electrónico.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- INFORMACIÓN COMPLEMENTARIA -->
+    <aside class="aside-info text-center p-4">
+        <div class="container">
+            <h3><i class="bi bi-lightbulb-fill"></i> ¡La tecnología es para todos!</h3>
+            <p>Aprender, compartir y descubrir nuevas oportunidades digitales comienza con un pequeño paso.</p>
+        </div>
+    </aside>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie-pagina text-center p-4">
+        <p class="mb-1"><strong>TECNO CERCA – Soluciones tecnológicas para todos</strong></p>
+        <p class="mb-1">Estudiante: Chamba Chamba Rosario Elizabeth</p>
+        <p class="mb-1">Materia: Desarrollo de Aplicaciones Web | Paralelo B</p>
+        <p class="mb-1">Periodo académico: 2026–2027</p>
+        <p class="mb-0">© 2026 TECNO CERCA. Proyecto académico.</p>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- FUNCIONES DE NAVEGACIÓN Y FORMULARIO -->
+    <script>
+        function mostrarSeccion(id) {
+            document.querySelectorAll('.pantalla').forEach(function(seccion) {
+                seccion.classList.remove('activa');
+            });
+
+            document.getElementById(id).classList.add('activa');
+
+            const menu = document.getElementById('menuPrincipal');
+            const menuAbierto = bootstrap.Collapse.getInstance(menu);
+
+            if (menuAbierto) {
+                menuAbierto.hide();
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function enviarFormulario(event) {
+            event.preventDefault();
+            alert('¡Gracias por escribir a TECNO CERCA! Tu mensaje de demostración ha sido registrado en esta página.');
+            event.target.reset();
+        }
+    </script>
+
+</body>
+</html>
